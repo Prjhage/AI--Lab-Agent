@@ -4,7 +4,6 @@
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev)
 [![Groq LLaMA3](https://img.shields.io/badge/Groq_LLaMA3-f3f4f6?style=for-the-badge&logo=groq&logoColor=black)](https://groq.com)
-[![Judge0](https://img.shields.io/badge/Judge0_Sandbox-252525?style=for-the-badge&logo=sublime-text&logoColor=white)](https://judge0.com)
 
 **VirtuaLab** is a next-generation, AI-agent guided, virtual laboratory environment designed to elevate practical computer science learning. Featuring integrated multi-language code sandboxes, contextual syllabus-trained RAG AI pairs, and step-by-step cryptographic verification paths, VirtuaLab eliminates complex local setup barriers and brings pair-programming support directly to students.
 
